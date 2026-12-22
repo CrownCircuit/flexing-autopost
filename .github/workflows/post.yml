@@ -3,6 +3,11 @@ on:
   schedule:
     - cron: "*/15 * * * *"   # checks every 15 min; posts whatever is due
   workflow_dispatch:
+    inputs:
+      check_only:
+        description: "Only test the connection (no posting)"
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency: post-queue
@@ -15,6 +20,7 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          CHECK_ONLY: ${{ inputs.check_only && '1' || '' }}
           PAGES_BASE: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
       - name: Save queue status
         run: |

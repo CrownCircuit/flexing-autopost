@@ -32,6 +32,9 @@ def publish(item):
     return p["id"]
 
 def main():
+    if os.environ.get("CHECK_ONLY"):
+        me = call("GET", USER, fields="username,media_count")
+        print("Connected to Instagram as @%s (%s posts)" % (me.get("username"), me.get("media_count"))); return
     q = json.load(open("queue.json"))
     now = dt.datetime.now(dt.timezone.utc); changed = False
     for item in q:
