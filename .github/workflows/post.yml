@@ -1,0 +1,22 @@
+name: Post Reels
+on:
+  schedule:
+    - cron: "*/15 * * * *"   # checks every 15 min; posts whatever is due
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: post-queue
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 post.py
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          PAGES_BASE: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+      - name: Save queue status
+        run: |
+          git config user.name "autopost"; git config user.email "autopost@users.noreply.github.com"
+          git add queue.json; git diff --cached --quiet || (git commit -m "queue: update status" && git push)
