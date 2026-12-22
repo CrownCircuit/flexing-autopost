@@ -1,0 +1,135 @@
+{
+ "series": "money",
+ "post_at": "2026-12-24T19:30:00-06:00",
+ "accent": "160,200,255",
+ "seed": 6,
+ "slug": "money",
+ "speed": 1.15,
+ "caption": "5 money mistakes that keep students broke 💸 Which one are you guilty of? Comment the number 👇 #moneytips #student #budgeting #savemoney #personalfinance #fyp",
+ "hook": {
+  "slam": [
+   {
+    "t": "STOP DOING"
+   },
+   {
+    "t": "THIS WITH",
+    "size": 120
+   },
+   {
+    "t": "YOUR MONEY",
+    "acc": true
+   }
+  ],
+  "icon": "!",
+  "title": "5 money mistakes that keep students <em>broke</em>",
+  "sub": "and the easy fix for each",
+  "say": "Stop doing this with your money. Five mistakes that keep students broke, and the easy fix for each."
+ },
+ "highlight": [
+  "money",
+  "broke",
+  "subscriptions",
+  "cook",
+  "emergency",
+  "used",
+  "free"
+ ],
+ "items": [
+  {
+   "name": "Forgotten subscriptions",
+   "sub": "check your statement",
+   "head": "FORGOTTEN <em>SUBSCRIPTIONS</em>",
+   "say": "One. Subscriptions you forgot about. Scroll your bank statement once a month and cancel what you don't use.",
+   "demo": {
+    "type": "redflag",
+    "items": [
+     {
+      "t": "Streaming app you haven't opened since summer"
+     },
+     {
+      "t": "Free trial that turned into a monthly charge"
+     },
+     {
+      "t": "Two music apps doing the same thing"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Eating out every day",
+   "sub": "cook 3 meals a week",
+   "head": "EATING OUT <em>DAILY</em>",
+   "say": "Two. Eating out every day. Cook just three meals a week and you'll notice the difference fast.",
+   "demo": {
+    "type": "schedule",
+    "rows": 1,
+    "rh": 300,
+    "fill": [
+     "Cook",
+     "Eat out",
+     "Cook",
+     "Eat out",
+     "Cook",
+     "Eat out",
+     "Leftovers"
+    ]
+   }
+  },
+  {
+   "name": "No emergency fund",
+   "sub": "start small",
+   "head": "NO <em>EMERGENCY</em> FUND",
+   "say": "Three. No emergency fund. Start small. Move a little into savings every time you get paid.",
+   "demo": {
+    "type": "memory",
+    "facts": [
+     "Payday: move a little to savings",
+     "Don't touch it for fun stuff",
+     "Only for real emergencies",
+     "Watch it grow"
+    ]
+   }
+  },
+  {
+   "name": "Buying everything new",
+   "sub": "check used first",
+   "head": "BUYING EVERYTHING <em>NEW</em>",
+   "say": "Four. Buying everything new. Check used first for furniture, textbooks, and electronics.",
+   "demo": {
+    "type": "compare",
+    "before": "New desk chair, full price, ships in a week.",
+    "after": "Same chair, used, picked up today for way less."
+   }
+  },
+  {
+   "name": "Paying for free stuff",
+   "sub": "free versions exist",
+   "head": "PAYING FOR <em>FREE</em> STUFF",
+   "say": "Five. Paying for apps that have free versions. Try the free plan first, and only upgrade if you really need it.",
+   "demo": {
+    "type": "search",
+    "query": "free alternative to paid note app",
+    "results": [
+     {
+      "t": "Free plan covers the basics",
+      "u": "app pricing page"
+     },
+     {
+      "t": "Student discounts available",
+      "u": "app pricing page"
+     },
+     {
+      "t": "Open source option",
+      "u": "project site"
+     }
+    ]
+   }
+  }
+ ],
+ "cta": {
+  "title": "Which one are you guilty of?",
+  "word": "1",
+  "pill": "Comment the number",
+  "say": "Which one are you guilty of? Comment the number, and follow for more."
+ }
+}

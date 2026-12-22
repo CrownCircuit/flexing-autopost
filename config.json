@@ -1,0 +1,4 @@
+{
+  "auto_approve_series": ["money", "ai_tips"],
+  "_note": "Scripts whose \"series\" is in this list are approved automatically. Set \"hold\": true in a script to keep it from posting."
+}
