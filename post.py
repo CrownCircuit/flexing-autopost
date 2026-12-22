@@ -2,8 +2,9 @@
 Secrets needed: IG_TOKEN (long-lived token), IG_USER_ID. Videos are served by GitHub Pages."""
 import json, os, sys, time, datetime as dt, urllib.request, urllib.parse
 
-API = "https://graph.instagram.com/v23.0"
-TOKEN = os.environ["IG_TOKEN"]; USER = os.environ["IG_USER_ID"]
+TOKEN = os.environ["IG_TOKEN"].strip(); USER = os.environ["IG_USER_ID"].strip()
+# Instagram-login tokens start with "IG"; Facebook/system-user tokens (Unified login) use graph.facebook.com
+API = "https://graph.instagram.com/v23.0" if TOKEN.startswith("IG") else "https://graph.facebook.com/v23.0"
 BASE = os.environ["PAGES_BASE"].rstrip("/")  # e.g. https://<user>.github.io/<repo>
 
 def call(method, path, **params):
