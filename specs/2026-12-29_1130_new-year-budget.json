@@ -1,0 +1,127 @@
+{
+ "series": "money",
+ "post_at": "2026-12-29T11:30:00-06:00",
+ "accent": "255,110,150",
+ "seed": 4,
+ "slug": "money",
+ "speed": 1.15,
+ "caption": "Make 2027 the year your money stops disappearing 📊 5-step budget for students. Comment YES if you're starting 👇 #budgeting #newyear #moneytips #student #personalfinance #fyp",
+ "hook": {
+  "slam": [
+   {
+    "t": "NEW YEAR."
+   },
+   {
+    "t": "NEW",
+    "size": 120
+   },
+   {
+    "t": "BUDGET.",
+    "acc": true
+   }
+  ],
+  "icon": "%",
+  "title": "Build a budget in <em>5 steps</em>",
+  "sub": "takes 20 minutes, works all year",
+  "say": "New year, new budget. Five steps, about twenty minutes, and it actually works."
+ },
+ "highlight": [
+  "budget",
+  "income",
+  "needs",
+  "savings",
+  "check"
+ ],
+ "items": [
+  {
+   "name": "Write down your income",
+   "sub": "what actually lands",
+   "head": "WRITE YOUR <em>INCOME</em>",
+   "say": "One. Write down what actually lands in your account each month, after taxes. Not your hourly rate, the real number.",
+   "demo": {
+    "type": "memory",
+    "facts": [
+     "Job paychecks",
+     "Allowance or family help",
+     "Side hustle money",
+     "Total per month"
+    ]
+   }
+  },
+  {
+   "name": "List your needs",
+   "sub": "rent, food, phone, transport",
+   "head": "LIST YOUR <em>NEEDS</em>",
+   "say": "Two. List the bills you must pay every month. Rent, food, phone, and getting to school or work.",
+   "demo": {
+    "type": "files",
+    "project": "Monthly needs",
+    "files": [
+     "Rent",
+     "Groceries",
+     "Phone",
+     "Bus pass",
+     "School stuff"
+    ],
+    "tag": "must pay"
+   }
+  },
+  {
+   "name": "Pay savings first",
+   "sub": "even a small amount",
+   "head": "PAY <em>SAVINGS</em> FIRST",
+   "say": "Three. Move a set amount to savings the day you get paid, before you spend anything. Even a small amount builds the habit.",
+   "demo": {
+    "type": "schedule",
+    "rows": 1,
+    "rh": 300,
+    "fill": [
+     "Payday",
+     "Save first",
+     "Bills",
+     "Food",
+     "Fun",
+     "Food",
+     "Check"
+    ]
+   }
+  },
+  {
+   "name": "Give fun a limit",
+   "sub": "spend it guilt-free",
+   "head": "GIVE FUN A <em>LIMIT</em>",
+   "say": "Four. Give yourself a fun money limit for the month. Spend it guilt free, and when it's gone, it's gone.",
+   "demo": {
+    "type": "compare",
+    "before": "Spend whatever, wonder where it went.",
+    "after": "Set a fun limit, enjoy it, stop when it's used."
+   }
+  },
+  {
+   "name": "Check once a week",
+   "sub": "five minutes on Sunday",
+   "head": "CHECK <em>WEEKLY</em>",
+   "say": "Five. Every Sunday, take five minutes to compare what you spent with your plan. Adjust, don't quit.",
+   "demo": {
+    "type": "schedule",
+    "rows": 1,
+    "rh": 300,
+    "fill": [
+     "Mon",
+     "Tue",
+     "Wed",
+     "Thu",
+     "Fri",
+     "Sat",
+     "5-min check"
+    ]
+   }
+  }
+ ],
+ "cta": {
+  "title": "Are you starting a budget this year?",
+  "word": "YES",
+  "pill": "Comment YES",
+  "say": "Are you starting a budget this year? Comment yes, and follow for more money tips."
+ }
+}

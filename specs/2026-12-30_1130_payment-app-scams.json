@@ -1,0 +1,129 @@
+{
+ "series": "money",
+ "post_at": "2026-12-30T11:30:00-06:00",
+ "accent": "255,215,80",
+ "seed": 1,
+ "slug": "money",
+ "speed": 1.15,
+ "caption": "Payment apps are fast. So are scammers 🚩 5 tricks to know before you send money. Share with a friend 👇 #scamalert #moneytips #paymentapps #staysafe #student #fyp",
+ "hook": {
+  "slam": [
+   {
+    "t": "BEFORE YOU"
+   },
+   {
+    "t": "HIT SEND",
+    "acc": true
+   },
+   {
+    "t": "WATCH THIS",
+    "size": 110
+   }
+  ],
+  "icon": "!",
+  "title": "5 payment app <em>scams</em>",
+  "sub": "Sending money is like handing over cash.",
+  "say": "Before you hit send on a payment app, watch this. Five scams to know."
+ },
+ "highlight": [
+  "scam",
+  "send",
+  "know",
+  "refund",
+  "bank"
+ ],
+ "items": [
+  {
+   "name": "Strangers",
+   "sub": "only pay people you know",
+   "head": "ONLY PAY PEOPLE <em>YOU KNOW</em>",
+   "say": "One. Never send money to someone you don't recognize. Once it's sent, getting it back can be really hard.",
+   "demo": {
+    "type": "redflag",
+    "items": [
+     {
+      "t": "Seller you've never met wants payment first"
+     },
+     {
+      "t": "New account with no history"
+     },
+     {
+      "t": "Pressure to pay right now"
+     }
+    ]
+   }
+  },
+  {
+   "name": "The fake friend",
+   "sub": "new number, emergency",
+   "head": "THE <em>FAKE FRIEND</em>",
+   "say": "Two. A friend or relative texts from a new number asking for money for an emergency. Call them on the number you know.",
+   "demo": {
+    "type": "chat",
+    "msgs": [
+     {
+      "who": "ai",
+      "text": "Lost my phone, this is my new number. Can you send me money? It's urgent."
+     },
+     {
+      "who": "you",
+      "text": "Calling your real number first."
+     }
+    ]
+   }
+  },
+  {
+   "name": "The fake bank",
+   "sub": "\"we're from your bank\"",
+   "head": "\"THIS IS YOUR <em>BANK</em>\"",
+   "say": "Three. Someone says they're from your bank and asks you to move money to keep it safe. Hang up, call the real number.",
+   "demo": {
+    "type": "notif",
+    "time": "10:15",
+    "items": [
+     {
+      "app": "Phone",
+      "t": "Incoming: Bank Security"
+     },
+     {
+      "app": "Messages",
+      "t": "Move your money to a safe account",
+      "c": "Never real. Hang up."
+     }
+    ]
+   }
+  },
+  {
+   "name": "\"Sent it by accident\"",
+   "sub": "refund trick",
+   "head": "\"I SENT IT BY <em>ACCIDENT</em>\"",
+   "say": "Four. A stranger says they sent you money by accident and asks for a refund. Don't send it. Contact the app's support instead.",
+   "demo": {
+    "type": "compare",
+    "before": "Send it back to the stranger right away.",
+    "after": "Don't touch it. Contact the app's support."
+   }
+  },
+  {
+   "name": "Got scammed?",
+   "sub": "report it fast",
+   "head": "GOT <em>SCAMMED</em>?",
+   "say": "Five. If you sent money you didn't mean to, contact the app and your bank right away and ask them to reverse it.",
+   "demo": {
+    "type": "memory",
+    "facts": [
+     "Contact the app's support",
+     "Call your bank",
+     "Screenshot everything",
+     "Report it"
+    ]
+   }
+  }
+ ],
+ "cta": {
+  "title": "Have you seen one of these?",
+  "word": "YES",
+  "pill": "Comment YES or NO",
+  "say": "Have you seen one of these? Comment yes or no, and send this to a friend."
+ }
+}

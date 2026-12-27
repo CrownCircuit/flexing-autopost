@@ -1,0 +1,122 @@
+{
+ "series": "ai_tips",
+ "post_at": "2027-01-03T15:30:00-06:00",
+ "accent": "140,200,255",
+ "seed": 6,
+ "slug": "ai tips",
+ "speed": 1.15,
+ "caption": "Job interview coming up? Practice with AI first 🎤 5 prompts to copy. Comment JOB if you're applying this month 👇 #jobinterview #ai #careertips #firstjob #aitools #student",
+ "hook": {
+  "slam": [
+   {
+    "t": "INTERVIEW"
+   },
+   {
+    "t": "NERVES?",
+    "acc": true
+   },
+   {
+    "t": "PRACTICE.",
+    "size": 120
+   }
+  ],
+  "icon": "AI",
+  "title": "Practice your <em>interview</em> with AI",
+  "sub": "5 prompts to copy",
+  "say": "Interview nerves? Practice with AI first. Five prompts to copy."
+ },
+ "highlight": [
+  "interview",
+  "practice",
+  "questions",
+  "feedback",
+  "ask"
+ ],
+ "items": [
+  {
+   "name": "Mock interview",
+   "sub": "one question at a time",
+   "head": "MOCK <em>INTERVIEW</em>",
+   "say": "One. Paste the job post and ask the AI to interview you, one question at a time, waiting for your answer.",
+   "demo": {
+    "type": "chat",
+    "msgs": [
+     {
+      "who": "ai",
+      "text": "Tell me about a time you handled a busy shift."
+     },
+     {
+      "who": "you",
+      "text": "At my last job during the holiday rush..."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Get feedback",
+   "sub": "make answers stronger",
+   "head": "GET <em>FEEDBACK</em>",
+   "say": "Two. After each answer, ask what was strong and what to make clearer. Keep your answers true to you.",
+   "demo": {
+    "type": "prompt",
+    "prompt": "Give me feedback on my answer. What's strong, what's unclear?",
+    "out": [
+     "Strong: clear example",
+     "Add: what you learned",
+     "Cut: the long intro"
+    ]
+   }
+  },
+  {
+   "name": "Tell me about yourself",
+   "sub": "a 30-second answer",
+   "head": "\"TELL ME ABOUT <em>YOURSELF</em>\"",
+   "say": "Three. Give it your real experience and ask for a thirty second answer structure. Then say it in your own words.",
+   "demo": {
+    "type": "memory",
+    "facts": [
+     "Who you are now",
+     "One thing you're proud of",
+     "Why this job",
+     "Keep it 30 seconds"
+    ]
+   }
+  },
+  {
+   "name": "Questions to ask them",
+   "sub": "always have two",
+   "head": "QUESTIONS TO <em>ASK</em>",
+   "say": "Four. Ask for good questions to ask the interviewer at the end. Having two ready makes you look prepared.",
+   "demo": {
+    "type": "flash",
+    "cards": [
+     {
+      "q": "What does a great first month look like?",
+      "a": "Shows you care about doing well"
+     },
+     {
+      "q": "How is the schedule set?",
+      "a": "Practical and smart"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Practice out loud",
+   "sub": "use voice mode",
+   "head": "PRACTICE <em>OUT LOUD</em>",
+   "say": "Five. If your AI app has voice mode, practice answering out loud. Saying it beats just reading it.",
+   "demo": {
+    "type": "wave",
+    "label": "Practicing out loud",
+    "tag": "voice"
+   }
+  }
+ ],
+ "cta": {
+  "title": "Applying for a job this month?",
+  "word": "JOB",
+  "pill": "Comment JOB",
+  "say": "Applying for a job this month? Comment job, and follow for more tips."
+ }
+}

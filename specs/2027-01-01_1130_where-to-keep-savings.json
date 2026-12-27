@@ -1,0 +1,125 @@
+{
+ "series": "money",
+ "post_at": "2027-01-01T11:30:00-06:00",
+ "accent": "255,170,60",
+ "seed": 1,
+ "slug": "money",
+ "speed": 1.15,
+ "caption": "Is your savings actually protected? 🏦 5 things to know before you pick where to keep it. Comment the number that surprised you 👇 #savings #banking #moneytips #personalfinance #student #fyp",
+ "hook": {
+  "slam": [
+   {
+    "t": "WHERE'S"
+   },
+   {
+    "t": "YOUR",
+    "size": 120
+   },
+   {
+    "t": "SAVINGS?",
+    "acc": true
+   }
+  ],
+  "icon": "$",
+  "title": "5 things to know about <em>savings</em> accounts",
+  "sub": "before you open one",
+  "say": "Where's your savings? Five things to know before you pick where to keep it."
+ },
+ "highlight": [
+  "savings",
+  "insured",
+  "fees",
+  "separate",
+  "automatic"
+ ],
+ "items": [
+  {
+   "name": "Check it's insured",
+   "sub": "look for FDIC",
+   "head": "CHECK IT'S <em>INSURED</em>",
+   "say": "One. Make sure the bank is FDIC insured. Deposits are covered up to two hundred fifty thousand dollars per depositor, per bank, per ownership category.",
+   "demo": {
+    "type": "memory",
+    "facts": [
+     "Look for 'Member FDIC'",
+     "Covers deposits",
+     "Up to $250,000",
+     "Per bank, per category"
+    ]
+   }
+  },
+  {
+   "name": "Know what's not covered",
+   "sub": "investments, crypto",
+   "head": "NOT <em>COVERED</em>",
+   "say": "Two. Stocks, bonds, mutual funds and crypto are not covered by FDIC insurance, even if a bank sells them.",
+   "demo": {
+    "type": "redflag",
+    "items": [
+     {
+      "t": "Stocks and bonds"
+     },
+     {
+      "t": "Mutual funds"
+     },
+     {
+      "t": "Crypto assets"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Avoid fees",
+   "sub": "minimums and monthly fees",
+   "head": "AVOID <em>FEES</em>",
+   "say": "Three. Read the fee list. Pick an account with no monthly fee or a minimum balance you can easily keep.",
+   "demo": {
+    "type": "compare",
+    "before": "Monthly fee unless you keep a big balance.",
+    "after": "No monthly fee, no minimum you can't meet."
+   }
+  },
+  {
+   "name": "Keep it separate",
+   "sub": "out of sight",
+   "head": "KEEP IT <em>SEPARATE</em>",
+   "say": "Four. Keep savings in a separate account from your spending money, so you don't accidentally swipe it away.",
+   "demo": {
+    "type": "files",
+    "project": "My accounts",
+    "files": [
+     "Checking: spending",
+     "Savings: emergencies",
+     "Savings: goals"
+    ],
+    "tag": "separate"
+   }
+  },
+  {
+   "name": "Make it automatic",
+   "sub": "every payday",
+   "head": "MAKE IT <em>AUTOMATIC</em>",
+   "say": "Five. Set up an automatic transfer on payday. Saving works best when you don't have to remember it.",
+   "demo": {
+    "type": "schedule",
+    "rows": 1,
+    "rh": 300,
+    "fill": [
+     "Payday",
+     "Auto-save",
+     "Bills",
+     "Food",
+     "Fun",
+     "Food",
+     "Rest"
+    ]
+   }
+  }
+ ],
+ "cta": {
+  "title": "Which one surprised you?",
+  "word": "1",
+  "pill": "Comment the number",
+  "say": "Which one surprised you? Comment the number, and follow for more money tips."
+ }
+}

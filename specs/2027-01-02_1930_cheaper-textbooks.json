@@ -1,0 +1,138 @@
+{
+ "series": "money",
+ "post_at": "2027-01-02T19:30:00-06:00",
+ "accent": "255,215,80",
+ "seed": 2,
+ "slug": "money",
+ "speed": 1.15,
+ "caption": "Don't pay full price for spring textbooks 📚 5 ways to spend less. Which one will you try? Comment the number 👇 #textbooks #college #studentlife #savemoney #studenthacks #fyp",
+ "hook": {
+  "slam": [
+   {
+    "t": "TEXTBOOKS"
+   },
+   {
+    "t": "COST HOW",
+    "size": 120
+   },
+   {
+    "t": "MUCH?!",
+    "acc": true
+   }
+  ],
+  "icon": "B",
+  "title": "5 ways to pay less for <em>textbooks</em>",
+  "sub": "before spring semester starts",
+  "say": "Textbooks cost how much? Five ways to pay less before spring semester."
+ },
+ "highlight": [
+  "textbooks",
+  "library",
+  "edition",
+  "rent",
+  "sell"
+ ],
+ "items": [
+  {
+   "name": "Wait for the first class",
+   "sub": "is it really required?",
+   "head": "WAIT FOR <em>CLASS ONE</em>",
+   "say": "One. If you can, wait until the first class. Some required books barely get used, and the professor will tell you.",
+   "demo": {
+    "type": "chat",
+    "msgs": [
+     {
+      "who": "you",
+      "text": "Do we need the full textbook or just a few chapters?"
+     },
+     {
+      "who": "ai",
+      "text": "Professor: mostly chapters 2 to 5, and the library has copies."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Check the library",
+   "sub": "course reserves",
+   "head": "CHECK THE <em>LIBRARY</em>",
+   "say": "Two. Check your campus library. Many keep copies of required textbooks on reserve that you can use for free.",
+   "demo": {
+    "type": "search",
+    "query": "campus library course reserves",
+    "results": [
+     {
+      "t": "Required textbook on reserve",
+      "u": "library catalog"
+     },
+     {
+      "t": "E-book version available",
+      "u": "library catalog"
+     },
+     {
+      "t": "Borrow from another library",
+      "u": "interlibrary loan"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Ask about older editions",
+   "sub": "often almost the same",
+   "head": "OLDER <em>EDITIONS</em>",
+   "say": "Three. Ask your professor if an older edition is okay. It's often nearly the same and costs much less.",
+   "demo": {
+    "type": "compare",
+    "before": "Newest edition, full price.",
+    "after": "Previous edition, used, professor said it's fine."
+   }
+  },
+  {
+   "name": "Rent or buy used",
+   "sub": "compare by ISBN",
+   "head": "RENT OR BUY <em>USED</em>",
+   "say": "Four. Search the book's ISBN number to compare renting, used, and digital prices before you buy anything.",
+   "demo": {
+    "type": "listing",
+    "price": "$25",
+    "title": "Intro Biology textbook, used",
+    "meta": "Same ISBN · Light highlighting",
+    "msgs": [
+     {
+      "t": "Still available?"
+     },
+     {
+      "t": "Yes, pickup on campus",
+      "from": "you"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Sell last semester's books",
+   "sub": "get money back",
+   "head": "<em>SELL</em> OLD BOOKS",
+   "say": "Five. Sell the books from last semester to students taking the class next. Post in your class or campus groups.",
+   "demo": {
+    "type": "notif",
+    "time": "1:05",
+    "items": [
+     {
+      "app": "Messages",
+      "t": "Do you still have the chem book?"
+     },
+     {
+      "app": "Messages",
+      "t": "Can meet at the library"
+     }
+    ]
+   }
+  }
+ ],
+ "cta": {
+  "title": "Which one will you try?",
+  "word": "1",
+  "pill": "Comment the number",
+  "say": "Which one will you try? Comment the number, and follow for more student money tips."
+ }
+}

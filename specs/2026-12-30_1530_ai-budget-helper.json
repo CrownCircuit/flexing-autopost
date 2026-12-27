@@ -1,0 +1,130 @@
+{
+ "series": "ai_tips",
+ "post_at": "2026-12-30T15:30:00-06:00",
+ "accent": "255,130,90",
+ "seed": 6,
+ "slug": "ai tips",
+ "speed": 1.15,
+ "caption": "Hate budgeting? Let AI do the boring part 🤖💸 5 prompts to copy. Which one are you using? Comment the number 👇 #ai #budgeting #moneytips #aitools #student #chatgpt",
+ "hook": {
+  "slam": [
+   {
+    "t": "HATE"
+   },
+   {
+    "t": "BUDGETING?",
+    "acc": true
+   },
+   {
+    "t": "USE AI.",
+    "size": 120
+   }
+  ],
+  "icon": "AI",
+  "title": "5 AI prompts for your <em>money</em>",
+  "sub": "Never paste account numbers or passwords.",
+  "say": "Hate budgeting? Use AI for the boring part. Five prompts you can copy today."
+ },
+ "highlight": [
+  "money",
+  "budget",
+  "groceries",
+  "subscriptions",
+  "goal"
+ ],
+ "items": [
+  {
+   "name": "Sort your spending",
+   "sub": "paste amounts, not account info",
+   "head": "SORT YOUR <em>SPENDING</em>",
+   "say": "One. Paste last month's purchases with amounts only and ask the AI to sort them into categories. Never paste account numbers.",
+   "demo": {
+    "type": "prompt",
+    "prompt": "Sort these purchases into categories and total each one.",
+    "out": [
+     "Food: biggest category",
+     "Transport: second",
+     "Fun: more than you think"
+    ]
+   }
+  },
+  {
+   "name": "Build a simple budget",
+   "sub": "from your real numbers",
+   "head": "BUILD A <em>BUDGET</em>",
+   "say": "Two. Tell it your monthly income and bills and ask for a simple budget with a savings amount built in.",
+   "demo": {
+    "type": "chat",
+    "msgs": [
+     {
+      "who": "you",
+      "text": "I make about this much a month. Rent and phone are these. Make me a budget."
+     },
+     {
+      "who": "ai",
+      "text": "Here's a plan: needs, savings first, then a fun limit."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Cheap grocery plan",
+   "sub": "a week of meals",
+   "head": "CHEAP <em>GROCERIES</em>",
+   "say": "Three. Ask for a week of cheap meals using the same ingredients, plus one shopping list. Less waste, fewer trips.",
+   "demo": {
+    "type": "schedule",
+    "rows": 1,
+    "rh": 300,
+    "fill": [
+     "Rice bowl",
+     "Pasta",
+     "Tacos",
+     "Rice bowl",
+     "Soup",
+     "Leftovers",
+     "Pasta"
+    ]
+   }
+  },
+  {
+   "name": "Find subscriptions to cut",
+   "sub": "keep, pause, cancel",
+   "head": "CUT <em>SUBSCRIPTIONS</em>",
+   "say": "Four. List your subscriptions and ask which ones overlap, and which you could pause, share, or cancel.",
+   "demo": {
+    "type": "files",
+    "project": "Subscriptions",
+    "files": [
+     "Music app",
+     "Video app #1",
+     "Video app #2",
+     "Cloud storage",
+     "Fitness app"
+    ],
+    "tag": "review"
+   }
+  },
+  {
+   "name": "Plan a savings goal",
+   "sub": "break it into paydays",
+   "head": "PLAN A <em>GOAL</em>",
+   "say": "Five. Give it a goal and a date, and ask how much to save every payday to get there on time.",
+   "demo": {
+    "type": "prompt",
+    "prompt": "I want to save for a new laptop by summer. I'm paid every two weeks.",
+    "out": [
+     "Count paydays until summer",
+     "Divide the cost by paydays",
+     "Set an automatic transfer"
+    ]
+   }
+  }
+ ],
+ "cta": {
+  "title": "Which prompt are you using first?",
+  "word": "1",
+  "pill": "Comment the number",
+  "say": "Which prompt are you using first? Comment the number, and follow for more."
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "series": "money",
+ "post_at": "2026-12-28T19:30:00-06:00",
+ "accent": "120,210,255",
+ "seed": 5,
+ "slug": "money",
+ "speed": 1.15,
+ "caption": "If someone asks you to pay with a gift card, it's a scam 🚩 Got a gift card this week? Watch this. Send it to a friend 👇 #scamalert #giftcards #moneytips #staysafe #student #fyp",
+ "hook": {
+  "slam": [
+   {
+    "t": "GIFT CARD"
+   },
+   {
+    "t": "PAYMENT?",
+    "acc": true
+   },
+   {
+    "t": "IT'S A SCAM.",
+    "size": 110
+   }
+  ],
+  "icon": "!",
+  "title": "5 gift card <em>scams</em> to know",
+  "sub": "Gift cards are for gifts, not payments.",
+  "say": "Someone wants you to pay with a gift card? It's a scam. Here are five to know."
+ },
+ "highlight": [
+  "scam",
+  "gift",
+  "code",
+  "receipt",
+  "pay"
+ ],
+ "items": [
+  {
+   "name": "Pay a bill with gift cards",
+   "sub": "always a scam",
+   "head": "PAY A BILL WITH <em>GIFT CARDS</em>",
+   "say": "One. Anyone who demands payment by gift card is a scammer. Real companies and agencies don't take bills in gift cards.",
+   "demo": {
+    "type": "redflag",
+    "items": [
+     {
+      "t": "Pay your fine with gift cards today"
+     },
+     {
+      "t": "Read me the numbers on the back"
+     },
+     {
+      "t": "Don't tell the store clerk why"
+     }
+    ]
+   }
+  },
+  {
+   "name": "The fake prize",
+   "sub": "pay a fee to claim it",
+   "head": "YOU <em>WON</em>, JUST PAY",
+   "say": "Two. You won a prize, but you have to pay a fee with a gift card to claim it. Real prizes don't charge you.",
+   "demo": {
+    "type": "notif",
+    "time": "9:41",
+    "items": [
+     {
+      "app": "Messages",
+      "t": "You won a $500 card!",
+      "c": "Pay a $20 fee to claim"
+     },
+     {
+      "app": "Messages",
+      "t": "Offer expires in 1 hour"
+     }
+    ]
+   }
+  },
+  {
+   "name": "The boss or friend text",
+   "sub": "please buy cards for me",
+   "head": "\"CAN YOU BUY <em>CARDS</em>?\"",
+   "say": "Three. A text from your boss or a friend asking you to buy gift cards fast. Call them on a number you already know.",
+   "demo": {
+    "type": "chat",
+    "msgs": [
+     {
+      "who": "ai",
+      "text": "Hey it's me, new number. Can you grab some gift cards for me? Urgent."
+     },
+     {
+      "who": "you",
+      "text": "Calling your old number first."
+     }
+    ]
+   }
+  },
+  {
+   "name": "The tampered card",
+   "sub": "check the package",
+   "head": "CHECK THE <em>PACKAGE</em>",
+   "say": "Four. Before you buy a gift card in a store, check the package isn't torn and the code area isn't scratched or exposed.",
+   "demo": {
+    "type": "memory",
+    "facts": [
+     "Package not torn",
+     "PIN area still covered",
+     "Barcode not covered by a sticker",
+     "Keep the receipt"
+    ]
+   }
+  },
+  {
+   "name": "Already got scammed?",
+   "sub": "act fast",
+   "head": "ALREADY <em>PAID</em>?",
+   "say": "Five. If you already paid a scammer with a gift card, contact the company that issued it right away and ask about a refund.",
+   "demo": {
+    "type": "compare",
+    "before": "Feel embarrassed and say nothing.",
+    "after": "Call the card company now, keep the card and receipt, report it."
+   }
+  }
+ ],
+ "cta": {
+  "title": "Have you ever gotten one of these?",
+  "word": "YES",
+  "pill": "Comment YES or NO",
+  "say": "Have you ever gotten one of these? Comment yes or no, and share this with a friend."
+ }
+}

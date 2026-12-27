@@ -1,0 +1,135 @@
+{
+ "series": "money",
+ "post_at": "2026-12-29T15:30:00-06:00",
+ "accent": "180,140,255",
+ "seed": 3,
+ "slug": "money",
+ "speed": 1.15,
+ "caption": "Stuck at home over winter break? ❄️ 5 gigs you can start this week. Which one fits you? Comment the number 👇 #winterbreak #sidehustle #makemoney #student #studentlife #fyp",
+ "hook": {
+  "slam": [
+   {
+    "t": "WINTER"
+   },
+   {
+    "t": "BREAK",
+    "size": 120
+   },
+   {
+    "t": "GIGS",
+    "acc": true
+   }
+  ],
+  "icon": "*",
+  "title": "5 winter break <em>gigs</em>",
+  "sub": "Start this week. No sign-up fees.",
+  "say": "Stuck at home over winter break? Here are five gigs you can start this week."
+ },
+ "highlight": [
+  "winter",
+  "snow",
+  "pets",
+  "tutoring",
+  "cleaning",
+  "gigs"
+ ],
+ "items": [
+  {
+   "name": "Shovel snow",
+   "sub": "ask neighbors first",
+   "head": "SHOVEL <em>SNOW</em>",
+   "say": "One. Shovel snow for neighbors. Knock on doors before the next storm and agree on a price before you start.",
+   "demo": {
+    "type": "notif",
+    "time": "7:02",
+    "items": [
+     {
+      "app": "Weather",
+      "t": "Snow tonight",
+      "c": "Several inches expected"
+     },
+     {
+      "app": "Messages",
+      "t": "Neighbor: can you do our driveway?"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Pet and house sitting",
+   "sub": "families travel in winter",
+   "head": "PET <em>SITTING</em>",
+   "say": "Two. Pet sit or house sit for families traveling during the holidays. Feed, walk, water plants, bring in mail.",
+   "demo": {
+    "type": "chat",
+    "msgs": [
+     {
+      "who": "ai",
+      "text": "We're away until the 4th. Could you feed the cat twice a day?"
+     },
+     {
+      "who": "you",
+      "text": "Yes! I'll send you a photo every visit."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Tutor for next semester",
+   "sub": "subjects you aced",
+   "head": "<em>TUTOR</em> YOUNGER STUDENTS",
+   "say": "Three. Tutor younger students in a subject you aced. Parents look for help before the new semester starts.",
+   "demo": {
+    "type": "flash",
+    "cards": [
+     {
+      "q": "Math help?",
+      "a": "Two sessions a week"
+     },
+     {
+      "q": "Essay review?",
+      "a": "One hour, online"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Post-holiday cleanup",
+   "sub": "decorations, garages",
+   "head": "HOLIDAY <em>CLEANUP</em>",
+   "say": "Four. Offer to take down decorations, pack boxes, or clean out garages after the holidays. Lots of people hate this job.",
+   "demo": {
+    "type": "memory",
+    "facts": [
+     "Take down lights",
+     "Pack decorations",
+     "Haul boxes to storage",
+     "Sweep the garage"
+    ]
+   }
+  },
+  {
+   "name": "Help people sell stuff",
+   "sub": "you list, they pay",
+   "head": "HELP PEOPLE <em>SELL</em>",
+   "say": "Five. Help neighbors list their unwanted stuff online. You take the photos and write the listing, they pay you a fee.",
+   "demo": {
+    "type": "listing",
+    "price": "$60",
+    "title": "Kids bike, barely used",
+    "meta": "Listed for a neighbor",
+    "msgs": [
+     {
+      "t": "Can I pick it up today?"
+     }
+    ]
+   }
+  }
+ ],
+ "cta": {
+  "title": "Which gig fits you?",
+  "word": "1",
+  "pill": "Comment the number",
+  "say": "Which gig fits you? Comment the number, and follow for more ways to earn."
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "series": "money",
+ "post_at": "2026-12-30T19:30:00-06:00",
+ "accent": "140,200,255",
+ "seed": 5,
+ "slug": "money",
+ "speed": 1.15,
+ "caption": "New Year's Eve without going broke 🎉 5 ways to celebrate on a budget. What are you doing tomorrow? Comment the number 👇 #newyearseve #budgetfriendly #moneytips #student #savemoney #fyp",
+ "hook": {
+  "slam": [
+   {
+    "t": "NYE"
+   },
+   {
+    "t": "WITHOUT",
+    "size": 120
+   },
+   {
+    "t": "GOING BROKE",
+    "acc": true
+   }
+  ],
+  "icon": "*",
+  "title": "New Year's Eve on a <em>budget</em>",
+  "sub": "fun night, no January regret",
+  "say": "New Year's Eve without going broke. Five ways to celebrate on a budget."
+ },
+ "highlight": [
+  "budget",
+  "potluck",
+  "free",
+  "ride",
+  "cash"
+ ],
+ "items": [
+  {
+   "name": "Host a potluck",
+   "sub": "everyone brings one thing",
+   "head": "HOST A <em>POTLUCK</em>",
+   "say": "One. Host a potluck instead of going out. Everyone brings one dish or drink, and nobody pays a cover charge.",
+   "demo": {
+    "type": "memory",
+    "facts": [
+     "You: the space and music",
+     "Friend 1: snacks",
+     "Friend 2: dessert",
+     "Friend 3: drinks"
+    ]
+   }
+  },
+  {
+   "name": "Find free events",
+   "sub": "check local listings",
+   "head": "FIND <em>FREE</em> EVENTS",
+   "say": "Two. Look up free local events. Many towns have public countdowns, fireworks, or community parties.",
+   "demo": {
+    "type": "search",
+    "query": "free new year's eve events near me",
+    "results": [
+     {
+      "t": "Public countdown downtown",
+      "u": "city events page"
+     },
+     {
+      "t": "Fireworks viewing spots",
+      "u": "local news"
+     },
+     {
+      "t": "Free community party",
+      "u": "library calendar"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Plan your ride early",
+   "sub": "split it or go together",
+   "head": "PLAN YOUR <em>RIDE</em>",
+   "say": "Three. Plan how you're getting home before you leave. Split a ride with friends or use public transit if it runs late.",
+   "demo": {
+    "type": "chat",
+    "msgs": [
+     {
+      "who": "you",
+      "text": "Who's splitting a ride home after midnight?"
+     },
+     {
+      "who": "ai",
+      "text": "Me! Four of us, split four ways."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Bring cash only",
+   "sub": "set your limit",
+   "head": "BRING <em>CASH</em> ONLY",
+   "say": "Four. Decide what you'll spend tonight and bring that in cash. When it's gone, you're done, no surprise charges.",
+   "demo": {
+    "type": "compare",
+    "before": "Tap your card all night, check the damage tomorrow.",
+    "after": "Bring a set amount of cash, stop when it's gone."
+   }
+  },
+  {
+   "name": "Game night at home",
+   "sub": "games, snacks, countdown",
+   "head": "<em>GAME NIGHT</em>",
+   "say": "Five. Do a game night at home with friends. Card games, snacks, and the countdown on TV. Cheap and actually fun.",
+   "demo": {
+    "type": "schedule",
+    "rows": 1,
+    "rh": 300,
+    "fill": [
+     "8 pm",
+     "Snacks",
+     "Games",
+     "Games",
+     "Music",
+     "11:59",
+     "Countdown"
+    ]
+   }
+  }
+ ],
+ "cta": {
+  "title": "What are you doing tomorrow night?",
+  "word": "1",
+  "pill": "Comment the number",
+  "say": "Which one are you doing tomorrow night? Comment the number, and follow for more."
+ }
+}

@@ -1,0 +1,135 @@
+{
+ "series": "money",
+ "post_at": "2027-01-03T19:30:00-06:00",
+ "accent": "230,120,255",
+ "seed": 5,
+ "slug": "money",
+ "speed": 1.15,
+ "caption": "Still paying full price as a student? 🎓 5 places to check for student discounts first. Comment the number you didn't know 👇 #studentdiscount #studentlife #savemoney #college #moneytips #fyp",
+ "hook": {
+  "slam": [
+   {
+    "t": "STUDENT?"
+   },
+   {
+    "t": "STOP PAYING",
+    "size": 110
+   },
+   {
+    "t": "FULL PRICE",
+    "acc": true
+   }
+  ],
+  "icon": "%",
+  "title": "5 places students get <em>discounts</em>",
+  "sub": "check before you pay",
+  "say": "Student? Stop paying full price. Five places to check for discounts first."
+ },
+ "highlight": [
+  "student",
+  "discount",
+  "music",
+  "software",
+  "ask"
+ ],
+ "items": [
+  {
+   "name": "Music and streaming",
+   "sub": "student plans exist",
+   "head": "MUSIC AND <em>STREAMING</em>",
+   "say": "One. Many music and streaming apps have student plans. You usually verify you're enrolled, then re-verify every year.",
+   "demo": {
+    "type": "memory",
+    "facts": [
+     "Check for a student plan",
+     "Verify enrollment",
+     "Re-verify each year",
+     "Cancel before it switches"
+    ]
+   }
+  },
+  {
+   "name": "Software through school",
+   "sub": "check your student portal",
+   "head": "SOFTWARE THROUGH <em>SCHOOL</em>",
+   "say": "Two. Check your student portal for software your school already pays for. You might be paying for something free.",
+   "demo": {
+    "type": "files",
+    "project": "Student portal",
+    "files": [
+     "Office apps",
+     "Cloud storage",
+     "Design software",
+     "Library databases"
+    ],
+    "tag": "check yours"
+   }
+  },
+  {
+   "name": "Delivery and shopping",
+   "sub": "student memberships",
+   "head": "DELIVERY AND <em>SHOPPING</em>",
+   "say": "Three. Some shopping and delivery memberships offer student or young adult pricing. Check before you pay full price.",
+   "demo": {
+    "type": "search",
+    "query": "student discount [app name]",
+    "results": [
+     {
+      "t": "Student membership page",
+      "u": "official site"
+     },
+     {
+      "t": "Verification steps",
+      "u": "official site"
+     },
+     {
+      "t": "What happens after it ends",
+      "u": "official site"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Read the fine print",
+   "sub": "it can auto-switch",
+   "head": "READ THE <em>FINE PRINT</em>",
+   "say": "Four. Student plans can switch to full price when you're no longer eligible. Set a reminder to check before that date.",
+   "demo": {
+    "type": "notif",
+    "time": "9:00",
+    "items": [
+     {
+      "app": "Calendar",
+      "t": "Student plan ends soon",
+      "c": "Re-verify or cancel"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Just ask",
+   "sub": "local spots too",
+   "head": "JUST <em>ASK</em>",
+   "say": "Five. Ask at local cafes, museums, theaters and gyms if they have a student discount. Bring your student ID.",
+   "demo": {
+    "type": "chat",
+    "msgs": [
+     {
+      "who": "you",
+      "text": "Do you have a student discount?"
+     },
+     {
+      "who": "ai",
+      "text": "We do! Just show your student ID."
+     }
+    ]
+   }
+  }
+ ],
+ "cta": {
+  "title": "Which one didn't you know?",
+  "word": "1",
+  "pill": "Comment the number",
+  "say": "Which one didn't you know? Comment the number, and follow for more student money tips."
+ }
+}

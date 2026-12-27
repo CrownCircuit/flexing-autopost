@@ -1,0 +1,124 @@
+{
+ "series": "ai_tips",
+ "post_at": "2026-12-29T19:30:00-06:00",
+ "accent": "90,230,190",
+ "seed": 2,
+ "slug": "ai tips",
+ "speed": 1.15,
+ "caption": "Your resolutions fail because they're vague 🎯 Use these 5 AI prompts to actually stick to them. Comment GOAL 👇 #newyearsresolution #ai #goals #productivity #aitools #chatgpt",
+ "hook": {
+  "slam": [
+   {
+    "t": "RESOLUTIONS"
+   },
+   {
+    "t": "FAIL?",
+    "acc": true
+   },
+   {
+    "t": "TRY THIS.",
+    "size": 120
+   }
+  ],
+  "icon": "AI",
+  "title": "5 AI prompts for goals that <em>stick</em>",
+  "sub": "Copy them. Paste them. Start Monday.",
+  "say": "Resolutions always fail? Try this. Five AI prompts that turn goals into a plan."
+ },
+ "highlight": [
+  "goals",
+  "plan",
+  "stick",
+  "week",
+  "habit"
+ ],
+ "items": [
+  {
+   "name": "Make it specific",
+   "sub": "vague goal → clear target",
+   "head": "MAKE IT <em>SPECIFIC</em>",
+   "say": "One. Tell the AI your vague goal and ask it to turn it into one clear, measurable target you can check off.",
+   "demo": {
+    "type": "prompt",
+    "prompt": "Turn 'get fit' into one specific goal I can measure.",
+    "out": [
+     "Walk 30 minutes, 4 days a week",
+     "Track it on a calendar",
+     "Check progress every Sunday"
+    ]
+   }
+  },
+  {
+   "name": "Break it into weeks",
+   "sub": "a 4-week plan",
+   "head": "BREAK IT INTO <em>WEEKS</em>",
+   "say": "Two. Ask for a four week plan that starts easy and builds up, so week one feels almost too simple.",
+   "demo": {
+    "type": "schedule",
+    "rows": 4,
+    "rh": 70,
+    "days": 7,
+    "total": "4 weeks",
+    "unit": "plan"
+   }
+  },
+  {
+   "name": "Plan for bad days",
+   "sub": "what if I miss one?",
+   "head": "PLAN FOR <em>BAD DAYS</em>",
+   "say": "Three. Ask what to do when you miss a day. A backup plan stops one bad day from ending the whole goal.",
+   "demo": {
+    "type": "chat",
+    "msgs": [
+     {
+      "who": "you",
+      "text": "What do I do if I skip a day?"
+     },
+     {
+      "who": "ai",
+      "text": "Never miss twice. Do a two-minute version the next day to keep the streak."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Stack it on a habit",
+   "sub": "attach to something you do",
+   "head": "<em>STACK</em> IT",
+   "say": "Four. Ask the AI to attach your new habit to something you already do every day, like after brushing your teeth.",
+   "demo": {
+    "type": "mindmap",
+    "center": "New habit",
+    "nodes": [
+     "Coffee",
+     "Commute",
+     "Lunch",
+     "Class",
+     "Dinner",
+     "Bedtime"
+    ]
+   }
+  },
+  {
+   "name": "Weekly check-in",
+   "sub": "review and adjust",
+   "head": "WEEKLY <em>CHECK-IN</em>",
+   "say": "Five. Every Sunday, tell the AI what worked and what didn't, and ask it to adjust next week's plan.",
+   "demo": {
+    "type": "prompt",
+    "prompt": "This week I hit 3 of 4 walks. Adjust next week.",
+    "out": [
+     "Keep 4 walks as the goal",
+     "Move one to the weekend",
+     "Add a 10-minute backup"
+    ]
+   }
+  }
+ ],
+ "cta": {
+  "title": "What's your goal for 2027?",
+  "word": "GOAL",
+  "pill": "Comment one word",
+  "say": "What's your goal for this year? Comment it in one word, and follow for more AI tips."
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "series": "ai_tips",
+ "post_at": "2026-12-28T15:30:00-06:00",
+ "accent": "255,170,60",
+ "seed": 6,
+ "slug": "ai tips",
+ "speed": 1.15,
+ "caption": "Stop typing, start snapping 📸 5 things to ask AI about a photo. Which one are you trying? Comment the number 👇 #ai #aitools #techtips #studytips #lifehacks #chatgpt",
+ "hook": {
+  "slam": [
+   {
+    "t": "STOP TYPING."
+   },
+   {
+    "t": "SNAP A",
+    "size": 120
+   },
+   {
+    "t": "PHOTO.",
+    "acc": true
+   }
+  ],
+  "icon": "AI",
+  "title": "5 things to ask AI about a <em>photo</em>",
+  "sub": "works on free plans, with limits",
+  "say": "Stop typing. Snap a photo. Five things to ask AI about a picture, and it works on free plans."
+ },
+ "highlight": [
+  "photo",
+  "snap",
+  "fridge",
+  "error",
+  "receipt",
+  "notes"
+ ],
+ "items": [
+  {
+   "name": "Your fridge",
+   "sub": "what can I cook?",
+   "head": "WHAT'S IN MY <em>FRIDGE</em>",
+   "say": "One. Snap your fridge and ask what you can cook tonight with only what's in there. Great for the end of the month.",
+   "demo": {
+    "type": "chat",
+    "msgs": [
+     {
+      "who": "you",
+      "text": "[photo of fridge] What can I cook with only this?"
+     },
+     {
+      "who": "ai",
+      "text": "Egg fried rice, a veggie omelet, or pasta with spinach. Want the fried rice steps?"
+     }
+    ]
+   }
+  },
+  {
+   "name": "An error message",
+   "sub": "explain and fix",
+   "head": "EXPLAIN THIS <em>ERROR</em>",
+   "say": "Two. Screenshot an error message on your laptop and ask what it means and how to fix it, step by step.",
+   "demo": {
+    "type": "terminal",
+    "lines": [
+     {
+      "t": "Error: disk almost full"
+     },
+     {
+      "t": "Step one: empty your downloads folder",
+      "out": true
+     },
+     {
+      "t": "Step two: clear old app caches",
+      "out": true
+     }
+    ],
+    "tag": "screenshot"
+   }
+  },
+  {
+   "name": "A group receipt",
+   "sub": "who owes what?",
+   "head": "SPLIT THE <em>RECEIPT</em>",
+   "say": "Three. Snap a restaurant receipt and tell it who ordered what. It splits the bill, tax and tip included.",
+   "demo": {
+    "type": "prompt",
+    "prompt": "Split this receipt. I had the burger, Sam had the pasta, we share the fries.",
+    "out": [
+     "You: burger + half fries",
+     "Sam: pasta + half fries",
+     "Tax and tip split by share"
+    ]
+   }
+  },
+  {
+   "name": "Your handwritten notes",
+   "sub": "turn into a study guide",
+   "head": "MESSY <em>NOTES</em>",
+   "say": "Four. Photograph your handwritten notes and ask for a clean summary plus five quiz questions to test yourself.",
+   "demo": {
+    "type": "flash",
+    "cards": [
+     {
+      "q": "Summarize these notes",
+      "a": "Five key points, clean and short"
+     },
+     {
+      "q": "Quiz me",
+      "a": "Five practice questions"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Anything you want to buy",
+   "sub": "compare prices",
+   "head": "BEFORE YOU <em>BUY</em>",
+   "say": "Five. Snap something you want to buy. Visual search tools can show prices at different stores before you pay full price.",
+   "demo": {
+    "type": "search",
+    "query": "[photo] desk lamp",
+    "results": [
+     {
+      "t": "Same lamp, three stores compared",
+      "u": "visual search"
+     },
+     {
+      "t": "Similar styles for less",
+      "u": "visual search"
+     },
+     {
+      "t": "Reviews and details",
+      "u": "visual search"
+     }
+    ]
+   }
+  }
+ ],
+ "cta": {
+  "title": "Which one are you trying first?",
+  "word": "1",
+  "pill": "Comment the number",
+  "say": "Which one are you trying first? Comment the number, and follow for more AI tips."
+ }
+}

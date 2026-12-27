@@ -1,0 +1,123 @@
+{
+ "series": "ai_tips",
+ "post_at": "2026-12-31T19:30:00-06:00",
+ "accent": "200,240,96",
+ "seed": 2,
+ "slug": "ai tips",
+ "speed": 1.15,
+ "caption": "Weird text? Ask AI for a second opinion before you click 🕵️ 5 prompts. Save this 👇 #scamalert #ai #aitools #cybersecurity #techtips #staysafe",
+ "hook": {
+  "slam": [
+   {
+    "t": "SKETCHY"
+   },
+   {
+    "t": "TEXT?",
+    "acc": true
+   },
+   {
+    "t": "ASK AI.",
+    "size": 120
+   }
+  ],
+  "icon": "?",
+  "title": "Use AI as a <em>scam</em> second opinion",
+  "sub": "Then verify with the real company.",
+  "say": "Got a sketchy text? Ask AI for a second opinion. Five prompts, then verify yourself."
+ },
+ "highlight": [
+  "scam",
+  "red",
+  "flags",
+  "verify",
+  "reply"
+ ],
+ "items": [
+  {
+   "name": "Paste the message",
+   "sub": "remove your personal info",
+   "head": "PASTE THE <em>MESSAGE</em>",
+   "say": "One. Copy the suspicious text, remove your personal details, and ask the AI to list any red flags it sees.",
+   "demo": {
+    "type": "prompt",
+    "prompt": "List the red flags in this message: 'Your package is on hold, pay $1.99 here'",
+    "out": [
+     "Urgent tone",
+     "Unknown link",
+     "Asks for payment"
+    ]
+   }
+  },
+  {
+   "name": "Check the link text",
+   "sub": "does it match?",
+   "head": "CHECK THE <em>LINK</em>",
+   "say": "Two. Ask whether the link looks like the real company's website. Don't open it, just paste the text of it.",
+   "demo": {
+    "type": "chat",
+    "msgs": [
+     {
+      "who": "you",
+      "text": "Does this link look like the real delivery company? (not opening it)"
+     },
+     {
+      "who": "ai",
+      "text": "The domain doesn't match the official site. Treat it as suspicious."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Job offer check",
+   "sub": "too good to be true?",
+   "head": "JOB OFFER <em>CHECK</em>",
+   "say": "Three. Paste a job offer and ask if it shows signs of a scam, like paying for training or depositing a check.",
+   "demo": {
+    "type": "redflag",
+    "items": [
+     {
+      "t": "Pay for training first"
+     },
+     {
+      "t": "Deposit this check, send some back"
+     },
+     {
+      "t": "Big money, little work"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Draft a safe reply",
+   "sub": "or no reply at all",
+   "head": "DRAFT A <em>SAFE REPLY</em>",
+   "say": "Four. Ask how to respond safely. Often the best answer is no reply, block, and report the number.",
+   "demo": {
+    "type": "memory",
+    "facts": [
+     "Don't reply",
+     "Don't click",
+     "Block the number",
+     "Report it"
+    ]
+   }
+  },
+  {
+   "name": "Then verify yourself",
+   "sub": "AI can be wrong",
+   "head": "THEN <em>VERIFY</em> YOURSELF",
+   "say": "Five. AI can be wrong, so always double check. Contact the company using its official app or a number you already know.",
+   "demo": {
+    "type": "compare",
+    "before": "Trust whatever the AI says.",
+    "after": "Use AI for a first look, then verify with the real company."
+   }
+  }
+ ],
+ "cta": {
+  "title": "Gotten a sketchy text this week?",
+  "word": "YES",
+  "pill": "Comment YES or NO",
+  "say": "Have you gotten a sketchy text this week? Comment yes or no, and follow for more."
+ }
+}

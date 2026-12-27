@@ -1,0 +1,133 @@
+{
+ "series": "money",
+ "post_at": "2026-12-31T15:30:00-06:00",
+ "accent": "110,240,140",
+ "seed": 3,
+ "slug": "money",
+ "speed": 1.15,
+ "caption": "One text can empty your account 🔒 5 settings and habits that protect your money. Did you know number 3? Comment YES or NO 👇 #cybersecurity #moneytips #scamalert #staysafe #student #fyp",
+ "hook": {
+  "slam": [
+   {
+    "t": "LOCK DOWN"
+   },
+   {
+    "t": "YOUR BANK",
+    "acc": true
+   },
+   {
+    "t": "TONIGHT",
+    "size": 120
+   }
+  ],
+  "icon": "#",
+  "title": "Protect your bank account in <em>5 steps</em>",
+  "sub": "takes ten minutes",
+  "say": "Lock down your bank account tonight. Five steps, about ten minutes."
+ },
+ "highlight": [
+  "bank",
+  "code",
+  "alerts",
+  "link",
+  "password"
+ ],
+ "items": [
+  {
+   "name": "Turn on multi-factor",
+   "sub": "a second lock",
+   "head": "TURN ON <em>MULTI-FACTOR</em>",
+   "say": "One. Turn on multi factor authentication in your banking app. Scammers need your password and the second code.",
+   "demo": {
+    "type": "memory",
+    "facts": [
+     "Open banking app",
+     "Security settings",
+     "Turn on multi-factor",
+     "Save backup options"
+    ]
+   }
+  },
+  {
+   "name": "Turn on alerts",
+   "sub": "every purchase, instantly",
+   "head": "TURN ON <em>ALERTS</em>",
+   "say": "Two. Turn on alerts for every purchase and login. If something weird happens, you'll know in seconds.",
+   "demo": {
+    "type": "notif",
+    "time": "2:14",
+    "items": [
+     {
+      "app": "Bank",
+      "t": "New login from a new device"
+     },
+     {
+      "app": "Bank",
+      "t": "Card used online",
+      "c": "Wasn't you? Tap to lock card"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Never share codes",
+   "sub": "anyone who asks is a scammer",
+   "head": "NEVER SHARE <em>CODES</em>",
+   "say": "Three. Never give anyone the verification code sent to your phone. Anyone who asks for it is a scammer, even claiming to be the bank.",
+   "demo": {
+    "type": "redflag",
+    "items": [
+     {
+      "t": "\"Read me the code we just sent\""
+     },
+     {
+      "t": "\"I'm from fraud prevention\""
+     },
+     {
+      "t": "\"I sent my code to your phone by mistake\""
+     }
+    ]
+   }
+  },
+  {
+   "name": "Don't tap links",
+   "sub": "go to the app yourself",
+   "head": "DON'T TAP THE <em>LINK</em>",
+   "say": "Four. Got a text about a problem with your account? Don't tap the link. Open the bank app or call the number on your card.",
+   "demo": {
+    "type": "compare",
+    "before": "Tap the link in the text and log in.",
+    "after": "Close it. Open the real app yourself."
+   }
+  },
+  {
+   "name": "Unique password",
+   "sub": "not your other ones",
+   "head": "UNIQUE <em>PASSWORD</em>",
+   "say": "Five. Use a password for your bank that you don't use anywhere else. A password manager makes this easy.",
+   "demo": {
+    "type": "terminal",
+    "lines": [
+     {
+      "t": "bank password reused on 4 sites"
+     },
+     {
+      "t": "risk: high",
+      "out": true
+     },
+     {
+      "t": "new unique password saved",
+      "out": true
+     }
+    ],
+    "tag": "password check"
+   }
+  }
+ ],
+ "cta": {
+  "title": "Did you know number 3?",
+  "word": "YES",
+  "pill": "Comment YES or NO",
+  "say": "Did you know number three? Comment yes or no, and follow for more."
+ }
+}

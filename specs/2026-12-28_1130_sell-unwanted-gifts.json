@@ -1,0 +1,135 @@
+{
+ "series": "money",
+ "post_at": "2026-12-28T11:30:00-06:00",
+ "accent": "200,240,96",
+ "seed": 1,
+ "slug": "money",
+ "speed": 1.15,
+ "caption": "Got gifts you'll never use? 🎁 Turn them into cash the smart way. Which one are you selling? Comment the number 👇 #sellonline #makemoney #declutter #student #sidehustle #fyp",
+ "hook": {
+  "slam": [
+   {
+    "t": "GOT GIFTS"
+   },
+   {
+    "t": "YOU DON'T",
+    "size": 120
+   },
+   {
+    "t": "WANT?",
+    "acc": true
+   }
+  ],
+  "icon": "$",
+  "title": "Turn unwanted gifts into <em>cash</em>",
+  "sub": "the smart way, in 5 steps",
+  "say": "Got gifts you don't want? Here's how to turn them into cash, the smart way."
+ },
+ "highlight": [
+  "gifts",
+  "cash",
+  "return",
+  "photos",
+  "price",
+  "cash"
+ ],
+ "items": [
+  {
+   "name": "Check the return first",
+   "sub": "gift receipt = store credit",
+   "head": "CHECK THE <em>RETURN</em> FIRST",
+   "say": "One. Check if it can be returned first. A gift receipt can get you store credit for something you'll actually use.",
+   "demo": {
+    "type": "memory",
+    "facts": [
+     "Find the gift receipt",
+     "Check the return window",
+     "Keep tags and box",
+     "Swap for what you need"
+    ]
+   }
+  },
+  {
+   "name": "Keep it unopened",
+   "sub": "sealed sells faster",
+   "head": "KEEP IT <em>SEALED</em>",
+   "say": "Two. Don't open it. New in box items look more trustworthy and usually sell faster than opened ones.",
+   "demo": {
+    "type": "compare",
+    "before": "Opened, box missing, no tags.",
+    "after": "Sealed in the box, tags on, ready to sell."
+   }
+  },
+  {
+   "name": "Take clean photos",
+   "sub": "daylight, plain background",
+   "head": "TAKE CLEAN <em>PHOTOS</em>",
+   "say": "Three. Take clean photos in daylight on a plain background. Show the box, the label, and any details buyers ask about.",
+   "demo": {
+    "type": "listing",
+    "price": "$35",
+    "title": "Wireless earbuds, new in box",
+    "meta": "Sealed · Local pickup",
+    "msgs": [
+     {
+      "t": "Is this still available?"
+     },
+     {
+      "t": "Yes! Still sealed.",
+      "from": "you"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Price it right",
+   "sub": "check sold listings",
+   "head": "PRICE IT <em>RIGHT</em>",
+   "say": "Four. Search the same item and look at what it actually sold for, not what people are asking. Price a little under that.",
+   "demo": {
+    "type": "search",
+    "query": "wireless earbuds sold listings",
+    "results": [
+     {
+      "t": "Sold prices from the last month",
+      "u": "marketplace search"
+     },
+     {
+      "t": "Compare condition: new vs used",
+      "u": "marketplace search"
+     },
+     {
+      "t": "Price slightly under to sell fast",
+      "u": "your listing"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Sell safely",
+   "sub": "meet in public, take cash",
+   "head": "SELL <em>SAFELY</em>",
+   "say": "Five. Meet local buyers in a busy public place, bring a friend, and take cash. Never accept a check for more than your price.",
+   "demo": {
+    "type": "redflag",
+    "items": [
+     {
+      "t": "Buyer sends a check for more than your price"
+     },
+     {
+      "t": "Asks for a code sent to your phone"
+     },
+     {
+      "t": "Says they paid you twice, wants a refund"
+     }
+    ]
+   }
+  }
+ ],
+ "cta": {
+  "title": "Which gift are you selling?",
+  "word": "1",
+  "pill": "Comment the number",
+  "say": "Which tip are you using first? Comment the number, and follow for more."
+ }
+}

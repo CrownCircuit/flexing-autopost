@@ -1,0 +1,130 @@
+{
+ "series": "money",
+ "post_at": "2027-01-03T11:30:00-06:00",
+ "accent": "255,130,90",
+ "seed": 1,
+ "slug": "money",
+ "speed": 1.15,
+ "caption": "Selling stuff online? Buyers can be scammers too 🚩 5 tricks to watch for. Send this to someone who sells 👇 #sellonline #scamalert #marketplace #sidehustle #staysafe #fyp",
+ "hook": {
+  "slam": [
+   {
+    "t": "SELLING"
+   },
+   {
+    "t": "ONLINE?",
+    "acc": true
+   },
+   {
+    "t": "READ THIS",
+    "size": 120
+   }
+  ],
+  "icon": "!",
+  "title": "5 tricks scam <em>buyers</em> use",
+  "sub": "and how to stay safe",
+  "say": "Selling stuff online? Read this. Five tricks scam buyers use, and how to stay safe."
+ },
+ "highlight": [
+  "scam",
+  "check",
+  "code",
+  "paid",
+  "cash"
+ ],
+ "items": [
+  {
+   "name": "The overpaying check",
+   "sub": "too much money = scam",
+   "head": "THE <em>OVERPAYMENT</em>",
+   "say": "One. A buyer sends a check for more than your price and asks you to send back the difference. Never accept that.",
+   "demo": {
+    "type": "redflag",
+    "items": [
+     {
+      "t": "Check for more than your price"
+     },
+     {
+      "t": "\"Just send back the extra\""
+     },
+     {
+      "t": "\"My assistant will pick it up\""
+     }
+    ]
+   }
+  },
+  {
+   "name": "\"Funds available\" isn't cleared",
+   "sub": "fake checks bounce later",
+   "head": "AVAILABLE ≠ <em>CLEARED</em>",
+   "say": "Two. Even if the money shows up in your account, a fake check can bounce days later, and you pay the bank back.",
+   "demo": {
+    "type": "notif",
+    "time": "11:11",
+    "items": [
+     {
+      "app": "Bank",
+      "t": "Deposit available",
+      "c": "Looks good... for now"
+     },
+     {
+      "app": "Bank",
+      "t": "Deposit returned",
+      "c": "Check was fake"
+     }
+    ]
+   }
+  },
+  {
+   "name": "The verification code ask",
+   "sub": "\"prove you're real\"",
+   "head": "THE <em>CODE</em> TRICK",
+   "say": "Three. A buyer asks you to share a code sent to your phone to prove you're real. Don't. That code is for you only.",
+   "demo": {
+    "type": "chat",
+    "msgs": [
+     {
+      "who": "ai",
+      "text": "Before I buy, read me the code I just sent to your phone."
+     },
+     {
+      "who": "you",
+      "text": "No. Blocking you."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Fake \"paid twice\" emails",
+   "sub": "check the app, not the email",
+   "head": "\"I <em>PAID</em> TWICE\"",
+   "say": "Four. A buyer claims they paid you twice and wants a refund, or sends a payment email. Check your actual app or bank.",
+   "demo": {
+    "type": "compare",
+    "before": "Trust the payment email and ship.",
+    "after": "Open your real app and confirm the money is there."
+   }
+  },
+  {
+   "name": "Meet local, take cash",
+   "sub": "busy public place",
+   "head": "MEET <em>LOCAL</em>",
+   "say": "Five. When you can, meet local buyers in a busy public place, bring a friend, and take cash.",
+   "demo": {
+    "type": "memory",
+    "facts": [
+     "Busy public place",
+     "Daytime",
+     "Bring a friend",
+     "Cash in hand"
+    ]
+   }
+  }
+ ],
+ "cta": {
+  "title": "Has a buyer ever tried this on you?",
+  "word": "YES",
+  "pill": "Comment YES or NO",
+  "say": "Has a buyer ever tried this on you? Comment yes or no, and follow for more."
+ }
+}

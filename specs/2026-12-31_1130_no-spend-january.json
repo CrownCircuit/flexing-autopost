@@ -1,0 +1,128 @@
+{
+ "series": "money",
+ "post_at": "2026-12-31T11:30:00-06:00",
+ "accent": "230,120,255",
+ "seed": 4,
+ "slug": "money",
+ "speed": 1.15,
+ "caption": "Spent too much in December? 😅 Try a no-spend January. 5 rules that make it doable. Are you in? Comment IN 👇 #nospendchallenge #nospendjanuary #savemoney #budgeting #student #fyp",
+ "hook": {
+  "slam": [
+   {
+    "t": "SPENT TOO"
+   },
+   {
+    "t": "MUCH?",
+    "acc": true
+   },
+   {
+    "t": "TRY THIS.",
+    "size": 120
+   }
+  ],
+  "icon": "0",
+  "title": "The no-spend <em>January</em> challenge",
+  "sub": "5 rules that make it doable",
+  "say": "Spent too much in December? Try this. A no spend January, with five rules that make it doable."
+ },
+ "highlight": [
+  "January",
+  "needs",
+  "list",
+  "free",
+  "save"
+ ],
+ "items": [
+  {
+   "name": "Needs are allowed",
+   "sub": "rent, groceries, bills",
+   "head": "NEEDS ARE <em>ALLOWED</em>",
+   "say": "One. Rent, groceries, bills and getting to work are allowed. You're only cutting the extras, not starving.",
+   "demo": {
+    "type": "compare",
+    "before": "Allowed: rent, groceries, bus pass, phone bill.",
+    "after": "Paused: takeout, new clothes, random online orders."
+   }
+  },
+  {
+   "name": "Write your rules",
+   "sub": "decide before you start",
+   "head": "WRITE YOUR <em>RULES</em>",
+   "say": "Two. Write your rules before you start, like no takeout and no online shopping. Clear rules beat willpower.",
+   "demo": {
+    "type": "memory",
+    "facts": [
+     "No takeout",
+     "No online shopping",
+     "Coffee from home",
+     "One planned treat a week"
+    ]
+   }
+  },
+  {
+   "name": "Use a wish list",
+   "sub": "wait 30 days",
+   "head": "USE A <em>WISH LIST</em>",
+   "say": "Three. Want something? Put it on a list and wait until February. Half the stuff won't matter by then.",
+   "demo": {
+    "type": "files",
+    "project": "Wait until Feb",
+    "files": [
+     "Hoodie",
+     "Phone case",
+     "Headphones",
+     "Sneakers"
+    ],
+    "tag": "30-day wait"
+   }
+  },
+  {
+   "name": "Find free fun",
+   "sub": "library, parks, game nights",
+   "head": "FIND <em>FREE</em> FUN",
+   "say": "Four. Find free fun. Library cards, free museum days, park walks, and game nights with friends.",
+   "demo": {
+    "type": "schedule",
+    "rows": 1,
+    "rh": 300,
+    "fill": [
+     "Library",
+     "Walk",
+     "Games",
+     "Movie at home",
+     "Free museum",
+     "Cook",
+     "Rest"
+    ]
+   }
+  },
+  {
+   "name": "Save what you skip",
+   "sub": "watch it add up",
+   "head": "SAVE WHAT YOU <em>SKIP</em>",
+   "say": "Five. Every time you skip a purchase, move that amount to savings. Watching it grow keeps you going.",
+   "demo": {
+    "type": "notif",
+    "time": "8:30",
+    "items": [
+     {
+      "app": "Bank",
+      "t": "Transfer to savings",
+      "c": "Skipped takeout tonight"
+     },
+     {
+      "app": "Bank",
+      "t": "Transfer to savings",
+      "c": "Skipped online order"
+     }
+    ]
+   }
+  }
+ ],
+ "cta": {
+  "title": "Are you doing no-spend January?",
+  "word": "IN",
+  "pill": "Comment IN",
+  "say": "Are you doing no spend January? Comment in, and follow to keep each other going."
+ }
+}

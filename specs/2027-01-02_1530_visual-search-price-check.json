@@ -1,0 +1,132 @@
+{
+ "series": "ai_tips",
+ "post_at": "2027-01-02T15:30:00-06:00",
+ "accent": "90,230,190",
+ "seed": 3,
+ "slug": "ai tips",
+ "speed": 1.15,
+ "caption": "Stop paying full price 📸 Use your camera to compare prices before you buy. Did you know this? Comment YES or NO 👇 #ai #googlelens #savemoney #shoppingtips #techtips #aitools",
+ "hook": {
+  "slam": [
+   {
+    "t": "POINT."
+   },
+   {
+    "t": "SEARCH.",
+    "size": 120
+   },
+   {
+    "t": "SAVE.",
+    "acc": true
+   }
+  ],
+  "icon": "?",
+  "title": "Price check anything with your <em>camera</em>",
+  "sub": "free visual search, built into your phone",
+  "say": "Point, search, save. Use your camera to check prices before you buy."
+ },
+ "highlight": [
+  "camera",
+  "price",
+  "search",
+  "stores",
+  "circle"
+ ],
+ "items": [
+  {
+   "name": "Open visual search",
+   "sub": "Google app on Android and iPhone",
+   "head": "OPEN <em>VISUAL SEARCH</em>",
+   "say": "One. Open the Google app on Android or iPhone and tap the camera icon. That's Google Lens, and it's free.",
+   "demo": {
+    "type": "memory",
+    "facts": [
+     "Open the Google app",
+     "Tap the camera icon",
+     "Point at the product",
+     "Search"
+    ]
+   }
+  },
+  {
+   "name": "Snap the product",
+   "sub": "in store or at home",
+   "head": "SNAP THE <em>PRODUCT</em>",
+   "say": "Two. Point it at something you want to buy, in a store or a friend's place, and search what you see.",
+   "demo": {
+    "type": "search",
+    "query": "[photo] running shoes",
+    "results": [
+     {
+      "t": "Same shoe at different stores",
+      "u": "visual search"
+     },
+     {
+      "t": "Reviews and details",
+      "u": "visual search"
+     },
+     {
+      "t": "Similar styles",
+      "u": "visual search"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Compare prices",
+   "sub": "across stores",
+   "head": "COMPARE <em>PRICES</em>",
+   "say": "Three. Check the price at different stores before you pay. A two minute search can save you real money.",
+   "demo": {
+    "type": "compare",
+    "before": "Buy the first one you see at full price.",
+    "after": "Snap it, compare stores, then decide."
+   }
+  },
+  {
+   "name": "Circle to Search",
+   "sub": "on supported Android phones",
+   "head": "<em>CIRCLE</em> TO SEARCH",
+   "say": "Four. On supported Android phones, long press the home button or bar, then circle anything on screen to search it.",
+   "demo": {
+    "type": "notif",
+    "time": "4:20",
+    "items": [
+     {
+      "app": "Search",
+      "t": "Circle anything on your screen"
+     },
+     {
+      "app": "Search",
+      "t": "Long press home to start"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Ask follow-ups",
+   "sub": "reviews, sizes, alternatives",
+   "head": "ASK <em>FOLLOW-UPS</em>",
+   "say": "Five. Add a question to your photo, like is this good for running, or what's a cheaper alternative.",
+   "demo": {
+    "type": "chat",
+    "msgs": [
+     {
+      "who": "you",
+      "text": "[photo] Is there a cheaper option like this?"
+     },
+     {
+      "who": "ai",
+      "text": "Here are a few similar options to compare."
+     }
+    ]
+   }
+  }
+ ],
+ "cta": {
+  "title": "Did you know about this?",
+  "word": "YES",
+  "pill": "Comment YES or NO",
+  "say": "Did you know about this? Comment yes or no, and follow for more free tools."
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "series": "money",
+ "post_at": "2027-01-02T11:30:00-06:00",
+ "accent": "180,140,255",
+ "seed": 4,
+ "slug": "money",
+ "speed": 1.15,
+ "caption": "Your credit score isn't random 📈 Here's what actually goes into it. Did you know number 1? Comment YES or NO 👇 #creditscore #credit #moneytips #personalfinance #student #fyp",
+ "hook": {
+  "slam": [
+   {
+    "t": "YOUR CREDIT"
+   },
+   {
+    "t": "SCORE",
+    "acc": true
+   },
+   {
+    "t": "EXPLAINED",
+    "size": 120
+   }
+  ],
+  "icon": "%",
+  "title": "What goes into your <em>credit score</em>",
+  "sub": "the five parts of a FICO score",
+  "say": "Your credit score, explained. Here's what actually goes into it."
+ },
+ "highlight": [
+  "credit",
+  "time",
+  "owed",
+  "history",
+  "new"
+ ],
+ "items": [
+  {
+   "name": "Payment history",
+   "sub": "35%",
+   "head": "PAY ON <em>TIME</em>",
+   "say": "One. Payment history is about thirty five percent of a FICO score. Paying on time, every time, matters most.",
+   "demo": {
+    "type": "schedule",
+    "rows": 1,
+    "rh": 300,
+    "fill": [
+     "Paid",
+     "Paid",
+     "Paid",
+     "Paid",
+     "Paid",
+     "Paid",
+     "On time"
+    ]
+   }
+  },
+  {
+   "name": "Amounts owed",
+   "sub": "30%",
+   "head": "AMOUNTS <em>OWED</em>",
+   "say": "Two. Amounts owed are about thirty percent. Using a small part of your credit limit looks better than maxing it out.",
+   "demo": {
+    "type": "compare",
+    "before": "Card balance near the limit every month.",
+    "after": "Small balance, paid off in full."
+   }
+  },
+  {
+   "name": "Length of history",
+   "sub": "15%",
+   "head": "LENGTH OF <em>HISTORY</em>",
+   "say": "Three. Length of credit history is about fifteen percent. Older accounts help, so think twice before closing your first card.",
+   "demo": {
+    "type": "memory",
+    "facts": [
+     "Age of oldest account",
+     "Average age of accounts",
+     "Time builds this",
+     "Starting early helps"
+    ]
+   }
+  },
+  {
+   "name": "Credit mix",
+   "sub": "10%",
+   "head": "CREDIT <em>MIX</em>",
+   "say": "Four. Credit mix is about ten percent. Don't open loans just for this, it's the smallest piece.",
+   "demo": {
+    "type": "files",
+    "project": "Credit mix",
+    "files": [
+     "Credit card",
+     "Student loan",
+     "Car loan"
+    ],
+    "tag": "10%"
+   }
+  },
+  {
+   "name": "New credit",
+   "sub": "10%",
+   "head": "<em>NEW</em> CREDIT",
+   "say": "Five. New credit is about ten percent. Opening lots of accounts in a short time can count against you.",
+   "demo": {
+    "type": "redflag",
+    "items": [
+     {
+      "t": "Three store cards in one month"
+     },
+     {
+      "t": "Applying just for a free gift"
+     },
+     {
+      "t": "Opening cards you won't use"
+     }
+    ]
+   }
+  }
+ ],
+ "cta": {
+  "title": "Did you know number 1?",
+  "word": "YES",
+  "pill": "Comment YES or NO",
+  "say": "Did you know number one? Comment yes or no, and follow for more money basics."
+ }
+}

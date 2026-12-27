@@ -1,0 +1,122 @@
+{
+ "series": "ai_tips",
+ "post_at": "2027-01-01T15:30:00-06:00",
+ "accent": "120,210,255",
+ "seed": 6,
+ "slug": "ai tips",
+ "speed": 1.15,
+ "caption": "Learn a new skill in 2027 with a free AI tutor 🧠 5 prompts to copy. What skill? Comment it 👇 #ai #learnsomethingnew #newyear #aitools #studytips #selfimprovement",
+ "hook": {
+  "slam": [
+   {
+    "t": "LEARN"
+   },
+   {
+    "t": "ANY SKILL",
+    "acc": true
+   },
+   {
+    "t": "THIS YEAR",
+    "size": 120
+   }
+  ],
+  "icon": "AI",
+  "title": "Use AI as your <em>tutor</em>",
+  "sub": "5 prompts to learn anything",
+  "say": "Learn any skill this year. Use AI as your tutor with these five prompts."
+ },
+ "highlight": [
+  "skill",
+  "plan",
+  "explain",
+  "quiz",
+  "practice"
+ ],
+ "items": [
+  {
+   "name": "Ask for a roadmap",
+   "sub": "beginner to good",
+   "head": "ASK FOR A <em>ROADMAP</em>",
+   "say": "One. Tell it the skill and how much time you have each week, and ask for a simple beginner roadmap.",
+   "demo": {
+    "type": "prompt",
+    "prompt": "I have 3 hours a week. Give me a beginner roadmap to learn spreadsheets.",
+    "out": [
+     "Week 1: basics and formulas",
+     "Week 2: sorting and charts",
+     "Week 3: a real project"
+    ]
+   }
+  },
+  {
+   "name": "Explain it simply",
+   "sub": "like I'm new",
+   "head": "EXPLAIN IT <em>SIMPLY</em>",
+   "say": "Two. Stuck on a concept? Ask it to explain like you're brand new, then give one everyday example.",
+   "demo": {
+    "type": "chat",
+    "msgs": [
+     {
+      "who": "you",
+      "text": "Explain this like I'm brand new, with one real example."
+     },
+     {
+      "who": "ai",
+      "text": "Think of it like a recipe: ingredients in, steps, then the result."
+     }
+    ]
+   }
+  },
+  {
+   "name": "Quiz me",
+   "sub": "one question at a time",
+   "head": "<em>QUIZ</em> ME",
+   "say": "Three. Ask it to quiz you one question at a time and wait for your answer. It's way better than rereading.",
+   "demo": {
+    "type": "flash",
+    "cards": [
+     {
+      "q": "Question 1 of 5",
+      "a": "Your answer, then feedback"
+     },
+     {
+      "q": "Question 2 of 5",
+      "a": "Harder if you got it right"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Give me practice",
+   "sub": "small real tasks",
+   "head": "GIVE ME <em>PRACTICE</em>",
+   "say": "Four. Ask for small practice tasks you can finish in twenty minutes. You learn by doing, not by watching.",
+   "demo": {
+    "type": "memory",
+    "facts": [
+     "Task 1: 20 minutes",
+     "Task 2: 20 minutes",
+     "Task 3: mini project",
+     "Check my work"
+    ]
+   }
+  },
+  {
+   "name": "Review my work",
+   "sub": "what to fix next",
+   "head": "REVIEW MY <em>WORK</em>",
+   "say": "Five. Share what you made and ask for the one thing to improve next. Then double check advice on anything important.",
+   "demo": {
+    "type": "compare",
+    "before": "Watch tutorials for hours, never practice.",
+    "after": "Practice, get feedback, fix one thing, repeat."
+   }
+  }
+ ],
+ "cta": {
+  "title": "What skill are you learning?",
+  "word": "SKILL",
+  "pill": "Comment one word",
+  "say": "What skill are you learning this year? Comment it in one word, and follow for more."
+ }
+}

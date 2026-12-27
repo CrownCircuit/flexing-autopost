@@ -1,0 +1,132 @@
+{
+ "series": "money",
+ "post_at": "2027-01-01T19:30:00-06:00",
+ "accent": "255,110,150",
+ "seed": 5,
+ "slug": "money",
+ "speed": 1.15,
+ "caption": "Why is my first paycheck smaller than I expected? 🧾 5 things to know. Comment the number that surprised you 👇 #firstjob #paycheck #taxes #moneytips #student #fyp",
+ "hook": {
+  "slam": [
+   {
+    "t": "WHERE'D MY"
+   },
+   {
+    "t": "PAYCHECK",
+    "acc": true
+   },
+   {
+    "t": "GO?",
+    "size": 120
+   }
+  ],
+  "icon": "$",
+  "title": "Your first <em>paycheck</em> explained",
+  "sub": "why it's smaller than you thought",
+  "say": "Where did my paycheck go? Five things to know about your first paycheck."
+ },
+ "highlight": [
+  "paycheck",
+  "W-4",
+  "Social",
+  "Medicare",
+  "estimator"
+ ],
+ "items": [
+  {
+   "name": "Gross vs net",
+   "sub": "before vs after",
+   "head": "GROSS VS <em>NET</em>",
+   "say": "One. Gross pay is what you earned. Net pay is what lands in your account after taxes and deductions.",
+   "demo": {
+    "type": "compare",
+    "before": "Gross: hours times your hourly rate.",
+    "after": "Net: what's left after taxes and deductions."
+   }
+  },
+  {
+   "name": "Form W-4",
+   "sub": "fill it out carefully",
+   "head": "THE <em>W-4</em> FORM",
+   "say": "Two. Your W four form tells your employer how much federal income tax to withhold. Fill it out carefully when you start.",
+   "demo": {
+    "type": "files",
+    "project": "New job paperwork",
+    "files": [
+     "Form W-4",
+     "Direct deposit form",
+     "ID documents"
+    ],
+    "tag": "day one"
+   }
+  },
+  {
+   "name": "Social Security tax",
+   "sub": "6.2% of your pay",
+   "head": "<em>SOCIAL SECURITY</em>",
+   "say": "Three. Social Security tax takes six point two percent of your pay, and your employer pays the same amount.",
+   "demo": {
+    "type": "memory",
+    "facts": [
+     "Social Security: 6.2%",
+     "Your employer also pays 6.2%",
+     "Shows on your pay stub",
+     "Counts toward future benefits"
+    ]
+   }
+  },
+  {
+   "name": "Medicare tax",
+   "sub": "1.45% of your pay",
+   "head": "<em>MEDICARE</em> TAX",
+   "say": "Four. Medicare tax is one point four five percent of your pay. Look for both lines on your pay stub.",
+   "demo": {
+    "type": "terminal",
+    "lines": [
+     {
+      "t": "pay stub"
+     },
+     {
+      "t": "Social Security: 6.2%",
+      "out": true
+     },
+     {
+      "t": "Medicare: 1.45%",
+      "out": true
+     }
+    ],
+    "tag": "check yours"
+   }
+  },
+  {
+   "name": "Use the IRS estimator",
+   "sub": "free on irs.gov",
+   "head": "USE THE <em>ESTIMATOR</em>",
+   "say": "Five. The IRS has a free Tax Withholding Estimator. Use it to check your W four, and update it when your situation changes.",
+   "demo": {
+    "type": "search",
+    "query": "irs tax withholding estimator",
+    "results": [
+     {
+      "t": "Tax Withholding Estimator",
+      "u": "irs.gov"
+     },
+     {
+      "t": "About Form W-4",
+      "u": "irs.gov"
+     },
+     {
+      "t": "Have your pay stub ready",
+      "u": "irs.gov"
+     }
+    ]
+   }
+  }
+ ],
+ "cta": {
+  "title": "Which one surprised you?",
+  "word": "1",
+  "pill": "Comment the number",
+  "say": "Which one surprised you? Comment the number, and follow for more money basics."
+ }
+}
