@@ -54,12 +54,13 @@
    "head": "BREAK IT INTO <em>WEEKS</em>",
    "say": "Two. Ask for a four week plan that starts easy and builds up, so week one feels almost too simple.",
    "demo": {
-    "type": "schedule",
-    "rows": 4,
-    "rh": 70,
-    "days": 7,
-    "total": "4 weeks",
-    "unit": "plan"
+    "type": "memory",
+    "facts": [
+     "Week 1: tiny steps",
+     "Week 2: a bit more",
+     "Week 3: build up",
+     "Week 4: full goal"
+    ]
    }
   },
   {
